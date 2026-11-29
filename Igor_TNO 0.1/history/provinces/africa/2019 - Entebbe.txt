@@ -1,0 +1,8 @@
+owner = EGA
+controller = EGA
+add_core = EGA
+add_core = ZAN
+
+trade_goods = tea
+life_rating = 35
+

@@ -1,0 +1,15 @@
+owner = AST
+controller = AST
+add_core = AST
+trade_goods = wool
+life_rating = 40
+
+1836.1.2 = {
+	remove_core = AST
+	owner = AST
+	controller = AST
+	add_core = AST
+	colonial = 0
+}
+1861.1.1 = { railroad = 1 }
+

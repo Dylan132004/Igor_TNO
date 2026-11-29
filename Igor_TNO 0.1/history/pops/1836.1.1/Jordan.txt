@@ -1,0 +1,281 @@
+#Suriye Region (36000)  #see Syria.txt & Lebanon.txt for balance of region
+#under the rule of Egypt in 1836  
+#Amman (20000/5000 POPS) #now part of Jordan
+908 = {
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 975
+	}
+
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 85
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 275
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 4675
+	}
+}
+#Jerash (16000/4000 POPS) #now part of Jordan
+909 = {
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 45
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 85
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 250
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 3715
+	}
+
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 25
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 25
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 45
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 1010
+	}
+}
+#Badiyat al-Sham Region (40000)  #see Syria.txt, Iraq.txt & Saudi Arabia.txt for balance of region
+#under the "rule" of Egypt in 1836  
+#Ruwayshid (12000/3000 POPS) #now part of Jordan 
+910 = {
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 225
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 3725
+	}
+}
+#Maan (28000/7000 POPS) #now part of Jordan
+911 = {
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 250
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 3750
+	}
+
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 85
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 250
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 4675
+	}
+}
+#Palestine Region (20000)  #see Israel-Palestine.txt for balance of region
+#under the rule of Egypt in 1836  
+#Aqaba (20000/5000 POPS) #now part of Jordan 
+922 = {
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 60
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 1000
+	}
+
+	aristocrats = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	clergymen = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	artisans = {
+		culture = mashriqi
+		religion = placeholder
+		size = 250
+	}
+
+	soldiers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 35
+	}
+
+	farmers = {
+		culture = mashriqi
+		religion = placeholder
+		size = 4775
+	}
+
+}

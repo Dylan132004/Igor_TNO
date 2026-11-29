@@ -1,0 +1,5 @@
+owner = AHG
+controller = AHG
+add_core = AHG
+trade_goods = tea
+life_rating = 30

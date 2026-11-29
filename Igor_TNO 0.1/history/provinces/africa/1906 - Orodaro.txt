@@ -1,0 +1,6 @@
+owner = BFA
+controller = BFA
+add_core = BFA
+trade_goods = cattle
+life_rating = 35
+

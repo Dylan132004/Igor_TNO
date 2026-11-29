@@ -1,0 +1,6 @@
+owner = AHG
+controller = AHG
+add_core = AHG
+trade_goods = grain
+life_rating = 30
+

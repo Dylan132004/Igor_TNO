@@ -1,0 +1,11 @@
+owner = IET
+controller = IET
+add_core = IET
+add_core = ETH
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	owner = ETH
+	controller = ETH
+}
+

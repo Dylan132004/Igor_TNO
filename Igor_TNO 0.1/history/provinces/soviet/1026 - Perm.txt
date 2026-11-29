@@ -1,0 +1,15 @@
+owner = R05
+controller = R05
+add_core = R05
+trade_goods = iron
+life_rating = 33
+1861.1.1 = {
+	state_building = {
+		level = 1
+		building = artillery_factory
+		upgrade = yes
+	} 
+}
+
+
+

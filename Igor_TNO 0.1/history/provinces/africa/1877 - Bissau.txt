@@ -1,0 +1,7 @@
+owner = AF3
+controller = AF3
+add_core = AF3
+naval_base = 1
+trade_goods = grain
+life_rating = 35
+

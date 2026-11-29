@@ -1,0 +1,6 @@
+owner = BFA
+controller = BFA
+add_core = BFA
+trade_goods = grain
+life_rating = 35
+

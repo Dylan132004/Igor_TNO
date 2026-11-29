@@ -1,0 +1,9 @@
+owner = WGA
+controller = WGA
+add_core = WGA
+add_core = CNG
+trade_goods = iron
+life_rating = 35
+
+
+

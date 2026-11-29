@@ -1,0 +1,7 @@
+owner = ITA
+controller = ITA
+colonial = 2
+add_core = TRI
+trade_goods = fruit
+life_rating = 35
+

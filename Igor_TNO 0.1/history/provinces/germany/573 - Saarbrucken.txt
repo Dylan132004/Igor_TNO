@@ -1,0 +1,11 @@
+owner = HGE
+controller = HGE
+add_core = HGE
+add_core = GER
+
+#add_core = HGE
+trade_goods = coal
+life_rating = 38
+fort = 1
+1861.1.1 = { railroad = 3 }
+

@@ -1,0 +1,6 @@
+owner = SGA
+controller = SGA
+add_core = SGA
+trade_goods = wool
+life_rating = 35
+

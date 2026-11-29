@@ -1,0 +1,6 @@
+owner = SAL
+controller = SAL
+add_core = ALD
+trade_goods = fruit
+life_rating = 35
+

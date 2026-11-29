@@ -1,0 +1,10 @@
+owner = SAL
+controller = SAL
+add_core = ALD
+trade_goods = fruit
+life_rating = 35
+1861.1.1 = {
+	owner = SAL
+	controller = SAL
+	colonial = 2
+}

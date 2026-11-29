@@ -1,0 +1,11 @@
+owner = SGE
+controller = SGE
+add_core = SGE
+add_core = GER
+
+#add_core = BRA
+#add_core = SGE
+trade_goods = fruit
+life_rating = 38
+1861.1.1 = { railroad = 3 }
+

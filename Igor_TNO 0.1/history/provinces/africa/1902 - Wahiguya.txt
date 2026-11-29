@@ -1,0 +1,8 @@
+owner = BFA
+controller = BFA
+add_core = BFA
+trade_goods = iron
+life_rating = 35
+
+
+

@@ -1,0 +1,8 @@
+owner = EGA
+controller = EGA
+add_core = MOZ
+colonial = 2
+
+add_core = EGA
+trade_goods = coal
+life_rating = 35

@@ -1,0 +1,7 @@
+owner = IET
+controller = IET
+add_core = IET
+add_core = ETH
+trade_goods = cotton
+life_rating = 35
+

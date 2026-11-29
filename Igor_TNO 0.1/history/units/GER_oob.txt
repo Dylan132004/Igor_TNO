@@ -1,0 +1,127 @@
+ROM = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+BUL = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+HUN = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+BRG = {	
+	value = 200
+	level = 5
+	influence_value = 25
+}
+
+COC = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+BLT = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+UKR = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+MSC = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+BOH = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+SLO = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+POL = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+NET = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+COR = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+DEN = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+EGA = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+SGA = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+WGA = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+FIN = {	
+	value = 200
+	level = 5
+	influence_value = 25
+}
+
+NOR = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+BRI = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+IRE = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+

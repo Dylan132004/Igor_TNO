@@ -1,0 +1,6 @@
+owner = NGA
+controller = NGA
+add_core = NGA
+trade_goods = coal
+life_rating = 35
+

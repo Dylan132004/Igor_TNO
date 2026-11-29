@@ -1,0 +1,11 @@
+owner = SGA
+controller = SGA
+add_core = SGA
+add_core = ANG
+colonial = 2
+trade_goods = grain
+life_rating = 35
+1861.1.1 = {
+	naval_base = 1
+}
+

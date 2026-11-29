@@ -1,0 +1,9 @@
+owner = SGE
+controller = SGE
+add_core = SGE
+add_core = GER
+
+add_core = DEN
+trade_goods = cattle
+life_rating = 35
+

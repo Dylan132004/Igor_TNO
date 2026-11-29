@@ -1,0 +1,6 @@
+owner = CFR
+controller = CFR
+add_core = CFR
+trade_goods = cotton
+life_rating = 35
+

@@ -1,0 +1,10 @@
+owner = SGA
+controller = SGA
+add_core = SGA
+add_core = ANG
+colonial = 2
+trade_goods = iron
+life_rating = 35
+
+
+

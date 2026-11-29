@@ -1,0 +1,418 @@
+#Bayrut Region (52000)  #see Lebanon.txt for balance of region
+#under the rule of Egypt in 1836
+#Acre (52000/13000 POPS) #now part of Israel-Palestine  mashriqi-placeholder = druze
+916 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 85
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 60
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 350
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 60
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 5575
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2875
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 60
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 300
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 4750
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 60
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2850
+    }
+}
+#Palestine Region (236000)  #see Jordan.txt for balance of region
+#under the rule of Egypt in 1836
+#Jerusalem (68000/17000 POPS)
+917 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 300
+    }
+
+    bureaucrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 350
+    }
+
+    officers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 85
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 3300
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 275
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 9100
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 85
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 925
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 4100
+    }
+
+    clergymen = {
+        culture = south_italian
+        religion = placeholder
+        size = 670
+    }
+
+    artisans = {
+        culture = south_italian
+        religion = placeholder
+        size = 1075
+    }
+
+    farmers = {
+        culture = south_italian
+        religion = placeholder
+        size = 2175
+    }
+}
+#Nablus (44000/11000 POPS)
+918 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2025
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 8625
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 950
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 975
+    }
+}
+#Jaffa (48000/12000 POPS)
+919 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2100
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 8550
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 975
+    }
+
+    clergymen = {
+        culture = south_italian
+        religion = placeholder
+        size = 45
+    }
+
+    artisans = {
+        culture = south_italian
+        religion = placeholder
+        size = 500
+    }
+
+    farmers = {
+        culture = south_italian
+        religion = placeholder
+        size = 3675
+    }
+}
+#Gaza (44000/11000 POPS)
+920 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2250
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 225
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 8400
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 350
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2725
+    }
+}
+#Beersheba (36000/9000 POPS)
+921 = {
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 85
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 60
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 450
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 200
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 7425
+    }
+
+    aristocrats = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    clergymen = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = mashriqi
+        religion = placeholder
+        size = 85
+    }
+
+    soldiers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 35
+    }
+
+    farmers = {
+        culture = mashriqi
+        religion = placeholder
+        size = 2850
+    }
+}

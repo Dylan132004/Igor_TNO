@@ -1,0 +1,11 @@
+owner = AST
+controller = AST
+add_core = AST
+trade_goods = iron
+life_rating = 25
+
+1836.1.2 = {
+	remove_core = AST
+	add_core = AST
+}
+

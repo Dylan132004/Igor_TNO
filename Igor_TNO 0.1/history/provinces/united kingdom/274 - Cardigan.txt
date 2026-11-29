@@ -1,0 +1,9 @@
+owner = WLE
+controller = WLE
+add_core = WLE
+trade_goods = iron
+life_rating = 35
+1861.1.1 = { railroad = 3 }
+
+
+

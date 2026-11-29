@@ -1,0 +1,7 @@
+owner = IGY
+controller = IGY
+add_core = IGY
+add_core = EGY
+trade_goods = fruit
+life_rating = 35
+

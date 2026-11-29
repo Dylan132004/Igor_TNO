@@ -1,0 +1,12 @@
+owner = SGE
+controller = SGE
+add_core = SGE
+add_core = GER
+
+#add_core = SGE
+trade_goods = fish
+life_rating = 43
+1861.1.1 = {
+	fort = 1
+}
+

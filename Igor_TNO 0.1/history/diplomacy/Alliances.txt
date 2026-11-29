@@ -1,0 +1,149 @@
+#alliance=
+#	{
+#		first="BOL"
+#		second="PEU"
+#		end_date="1936.1.1"
+#		start_date="1836.1.1"
+#	}
+#	
+alliance=
+	{
+		first="CHI"
+		second="KOR"
+		end_date="1936.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="JAP"
+		second="SIA"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="JAP"
+		second="AHG"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="BOH"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="POL"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="NET"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="BRG"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="BRG"
+		second="BRI"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="DEN"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="ITA"
+		second="TUR"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="ITA"
+		second="SPA"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="EGA"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="JAP"
+		second="EIC"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="ITA"
+		second="YEM"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="ITA"
+		second="OMA"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="ITA"
+		second="NEJ"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+alliance=
+	{
+		first="GER"
+		second="FIN"
+		end_date="1999.1.1"
+		start_date="1836.1.1"
+	}
+
+
+
+
+
+

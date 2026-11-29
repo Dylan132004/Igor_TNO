@@ -1,0 +1,6 @@
+owner = SGA
+controller = SGA
+add_core = SGA
+trade_goods = grain
+life_rating = 35
+

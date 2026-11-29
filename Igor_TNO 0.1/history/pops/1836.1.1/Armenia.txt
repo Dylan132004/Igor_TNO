@@ -1,0 +1,310 @@
+#Armenia Region (30000)
+#under the rule of Russia in 1836
+#Erivan (128000/32000 POPS)
+1098 = {
+    bureaucrats = {
+        culture = turkish
+        religion = placeholder
+        size = 450
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = placeholder
+        size = 30
+    }
+
+    artisans = {
+        culture = turkish
+        religion = placeholder
+        size = 35
+    }
+
+    soldiers = {
+        culture = turkish
+        religion = placeholder
+        size = 95
+    }
+
+    aristocrats = {
+        culture = armenian
+        religion = placeholder
+        size = 375
+    }
+
+    bureaucrats = {
+        culture = armenian
+        religion = placeholder
+        size = 325
+    }
+
+    officers = {
+        culture = armenian
+        religion = placeholder
+        size = 70
+    }
+
+    clergymen = {
+        culture = armenian
+        religion = placeholder
+        size = 325
+    }
+
+    artisans = {
+        culture = armenian
+        religion = placeholder
+        size = 800
+    }
+
+    soldiers = {
+        culture = armenian
+        religion = placeholder
+        size = 325
+    }
+
+    farmers = {
+        culture = armenian
+        religion = placeholder
+        size = 30850
+    }
+
+    aristocrats = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 400
+    }
+
+    clergymen = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 300
+    }
+
+    artisans = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 750
+    }
+
+    soldiers = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 300
+    }
+
+    farmers = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 30050
+    }
+
+    aristocrats = {
+        culture = kurdish
+        religion = placeholder
+        size = 45
+    }
+
+    clergymen = {
+        culture = kurdish
+        religion = placeholder
+        size = 45
+    }
+
+    artisans = {
+        culture = kurdish
+        religion = placeholder
+        size = 300
+    }
+
+    farmers = {
+        culture = kurdish
+        religion = placeholder
+        size = 3850
+    }
+}
+#Gyumri (68000/17000 POPS)
+1099 = {
+    aristocrats = {
+        culture = armenian
+        religion = placeholder
+        size = 500
+    }
+
+    clergymen = {
+        culture = armenian
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = armenian
+        religion = placeholder
+        size = 1000
+    }
+
+    soldiers = {
+        culture = armenian
+        religion = placeholder
+        size = 375
+    }
+
+    farmers = {
+        culture = armenian
+        religion = placeholder
+        size = 34750
+    }
+
+    aristocrats = {
+        culture = turkish
+        religion = placeholder
+        size = 30
+    }
+
+    clergymen = {
+        culture = turkish
+        religion = placeholder
+        size = 35
+    }
+
+    artisans = {
+        culture = turkish
+        religion = placeholder
+        size = 60
+    }
+
+    soldiers = {
+        culture = turkish
+        religion = placeholder
+        size = 30
+    }
+
+    farmers = {
+        culture = turkish
+        religion = placeholder
+        size = 2025
+    }
+}
+#Kapan (44000/11000 POPS)
+1100 = {
+    aristocrats = {
+        culture = armenian
+        religion = placeholder
+        size = 325
+    }
+
+    clergymen = {
+        culture = armenian
+        religion = placeholder
+        size = 95
+    }
+
+    artisans = {
+        culture = armenian
+        religion = placeholder
+        size = 600
+    }
+
+    soldiers = {
+        culture = armenian
+        religion = placeholder
+        size = 95
+    }
+
+    farmers = {
+        culture = armenian
+        religion = placeholder
+        size = 9325
+    }
+
+    aristocrats = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 45
+    }
+
+    clergymen = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 45
+    }
+
+    artisans = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 350
+    }
+
+    soldiers = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 45
+    }
+
+    farmers = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 4775
+    }
+}
+#Nakhichevan (60000/15000 POPS) #now part of Azerbaijan
+1101 = {
+    aristocrats = {
+        culture = armenian
+        religion = placeholder
+        size = 325
+    }
+
+    clergymen = {
+        culture = armenian
+        religion = placeholder
+        size = 375
+    }
+
+    artisans = {
+        culture = armenian
+        religion = placeholder
+        size = 650
+    }
+
+    soldiers = {
+        culture = armenian
+        religion = placeholder
+        size = 300
+    }
+
+    farmers = {
+        culture = armenian
+        religion = placeholder
+        size = 10250
+    }
+
+    aristocrats = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 300
+    }
+
+    clergymen = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 95
+    }
+
+    artisans = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 500
+    }
+
+    soldiers = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 70
+    }
+
+    farmers = {
+        culture = azerbaijani
+        religion = placeholder
+        size = 6500
+    }
+}

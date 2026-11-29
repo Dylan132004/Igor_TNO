@@ -1,0 +1,11 @@
+owner = SGE
+controller = SGE
+add_core = SGE
+add_core = GER
+
+add_core = DEN
+trade_goods = cattle
+life_rating = 35
+fort = 1
+1861.1.1 = { railroad = 2 }
+

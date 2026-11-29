@@ -1,0 +1,6 @@
+owner = CAR
+controller = CAR
+add_core = CAR
+trade_goods = tropical_wood
+life_rating = 35
+

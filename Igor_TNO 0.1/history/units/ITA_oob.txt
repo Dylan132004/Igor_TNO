@@ -1,0 +1,90 @@
+IAL = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+IGY = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+IET = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+CRO = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+ISR = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+GRE = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+
+TUR = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+SPA = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+SER = {	
+	value = 200
+	level = 5
+	influence_value = 25
+}
+
+YEM = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+NEJ = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+OMA = {	
+	value = 125
+	level = 5
+	influence_value = 25
+}
+
+ROM = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+BUL = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
+
+HUN = {	
+	value = 125
+	level = 3
+	influence_value = 25
+}
